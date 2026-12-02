@@ -4,7 +4,7 @@
 
 [![Build](https://github.com/Skymly/Observables.Samples/actions/workflows/build.yml/badge.svg)](https://github.com/Skymly/Observables.Samples/actions/workflows/build.yml)
 
-[nuget.org](https://www.nuget.org/packages/Observables.Events.R3/0.5.1) 上の **`0.5.1`** NuGet メタパッケージを使用した **[Skymly/Observables](https://github.com/Skymly/Observables)** の実行可能なサンプルアプリケーション集です（Events、RestAPI、SignalR、Mqtt、WebSocket、Grpc、Sse、Nats、Postgres、Redis）。
+[nuget.org](https://www.nuget.org/packages/Observables.Events.R3/0.6.0) 上の **`0.6.0`** NuGet メタパッケージを使用した **[Skymly/Observables](https://github.com/Skymly/Observables)** の実行可能なサンプルアプリケーション集です（Events、RestAPI、SignalR、Mqtt、WebSocket、Grpc、Sse、Nats、Postgres、Redis）。
 
 | パッケージ | サンプルプロジェクト |
 |------------|----------------------|
@@ -65,7 +65,7 @@ dotnet run --project Observables.Samples.Events.Routed
 
 CI は Nuke `./build.cmd Ci` を使用します（コンソールサンプルをビルド・実行し、GitHub Actions 上では `Observables.Samples.Events.Routed` を**スキップ**します）。
 
-`Directory.Build.props` は既定で `ObservablesPackageVersion` を **`0.5.1`**、`UseLocalObservables=false` に設定しています。
+`Directory.Build.props` は既定で `ObservablesPackageVersion` を **`0.6.0`**、`UseLocalObservables=false` に設定しています。
 
 ## ローカルの Observables リポジトリ利用（任意）
 

@@ -1,6 +1,6 @@
 # Observables.Samples.Grpc.Reactive
 
-Console sample for **`Observables.Grpc.Reactive`** `0.5.1` �?declarative gRPC interface proxies returning `IObservable<T>`.
+Console sample for **`Observables.Grpc.Reactive`** `0.6.0` �?declarative gRPC interface proxies returning `IObservable<T>`.
 
 ## Run
 
