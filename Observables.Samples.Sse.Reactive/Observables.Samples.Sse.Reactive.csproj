@@ -11,4 +11,8 @@
     <Description>Console sample for Observables.Sse.Reactive (IObservable SSE proxy).</Description>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Compile Include="../Shared/Demos/ResumingPriceFeed.cs" Link="Demos/ResumingPriceFeed.cs" />
+  </ItemGroup>
+
 </Project>

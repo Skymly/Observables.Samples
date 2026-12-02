@@ -4,7 +4,7 @@ Console.WriteLine("Observables.Samples.Sse - declarative Server-Sent Events prox
 Console.WriteLine(Observables.Samples.Sse.SampleMetadata.Describe());
 Console.WriteLine();
 
-RegistrationDemo.Run();
+await RecoveryDemo.RunAsync();
 
 Console.WriteLine();
 Console.WriteLine("Done.");

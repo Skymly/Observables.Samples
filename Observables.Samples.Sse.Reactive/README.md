@@ -6,7 +6,8 @@ Console sample for **`Observables.Sse.Reactive`** — declarative `[Sse]` interf
 
 - `[SseEvent("price")]` named events and the default `[SseEvent]` (`message`) on `IPriceFeedReactive`
 - Typed payload deserialization (`PriceTick`) and raw `string` passthrough
-- `SseService.For<IPriceFeedReactive>(connection)` factory registration (CI runs this without a live server)
+- Automatic reconnection with a server-supplied retry delay and a custom request header
+- The in-process HTTP handler serves one price per request. After the first response closes, the generated proxy sends `Last-Event-ID: first` and receives the second price. The next request carries `second` and receives HTTP 204, completing the subscription.
 
 ## Run
 
@@ -20,6 +21,6 @@ With a sibling Observables clone:
 dotnet run --project Observables.Samples.Sse.Reactive -p:UseLocalObservables=true
 ```
 
-## Live SSE (optional)
+## Use a live feed
 
-CI only checks that the source-generated factory is registered. To stream real events, point the `SseConnection` at a `text/event-stream` endpoint, then `Subscribe` to `Prices` / `Heartbeats` with System.Reactive operators. See [Observables.Docs — Sse](https://github.com/Skymly/Observables.Docs/blob/main/docs/sse.md).
+Replace `new HttpClient(new ResumingPriceFeed())` with your application's HTTP client and set the endpoint URI. The sample collects values until the server returns HTTP 204. For a continuously running feed, subscribe to `Prices` and dispose the subscription when you are finished. Setting `ShareConnection = true` lets concurrent subscriptions on the same connection instance share the HTTP stream.
