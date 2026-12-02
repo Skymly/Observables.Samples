@@ -6,7 +6,7 @@ Console sample for **`Observables.Events.R3`** `0.5.1` (classic CLR events �?R
 
 ```xml
 <PackageReference Include="Observables.Events.R3" Version="0.5.1" />
-<PackageReference Include="R3" Version="1.3.0" />
+<PackageReference Include="R3" Version="1.3.1" />
 ```
 
 This repo applies that via `Directory.Build.targets` when `UseLocalObservables=false`.
