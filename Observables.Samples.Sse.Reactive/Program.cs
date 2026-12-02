@@ -4,7 +4,7 @@ Console.WriteLine("Observables.Samples.Sse.Reactive - declarative Server-Sent Ev
 Console.WriteLine(Observables.Samples.Sse.Reactive.SampleMetadata.Describe());
 Console.WriteLine();
 
-RegistrationDemo.Run();
+await RecoveryDemo.RunAsync();
 
 Console.WriteLine();
 Console.WriteLine("Done.");

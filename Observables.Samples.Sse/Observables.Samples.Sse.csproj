@@ -11,4 +11,8 @@
     <Description>Console sample for Observables.Sse R3 proxy generator (no live server in CI).</Description>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Compile Include="../Shared/Demos/ResumingPriceFeed.cs" Link="Demos/ResumingPriceFeed.cs" />
+  </ItemGroup>
+
 </Project>
