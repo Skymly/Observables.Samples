@@ -7,7 +7,7 @@ internal static class SampleMetadata
 #if LOCAL_OBSERVABLES
         return "Reference mode: local ../Observables Mqtt runtime + R3 generator";
 #else
-        return "Package mode: Observables.Mqtt.R3 0.6.0 (nuget.org)";
+        return "Package mode: Observables.Mqtt.R3 1.0.0 (nuget.org)";
 #endif
     }
 }

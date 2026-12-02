@@ -1,11 +1,11 @@
 # Observables.Samples.Postgres.Reactive
 
-Console sample for **`Observables.Postgres.Reactive`** `0.6.0` — declarative PostgreSQL LISTEN/NOTIFY interface proxies returning `IObservable<T>`.
+Console sample for **`Observables.Postgres.Reactive`** `1.0.0` — declarative PostgreSQL LISTEN/NOTIFY interface proxies returning `IObservable<T>`.
 
 ## Package reference (default)
 
 ```xml
-<PackageReference Include="Observables.Postgres.Reactive" Version="0.6.0" />
+<PackageReference Include="Observables.Postgres.Reactive" Version="1.0.0" />
 <PackageReference Include="Npgsql" Version="10.0.3" />
 ```
 
