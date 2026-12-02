@@ -1,6 +1,6 @@
 # Observables.Samples.SignalR.Reactive
 
-Console sample for **`Observables.SignalR.Reactive`** `0.6.0` �?declarative hub interface proxies returning `IObservable<T>`.
+Console sample for **`Observables.SignalR.Reactive`** `1.0.0` �?declarative hub interface proxies returning `IObservable<T>`.
 
 ## Run
 

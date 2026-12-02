@@ -4,7 +4,7 @@
 
 [![Build](https://github.com/Skymly/Observables.Samples/actions/workflows/build.yml/badge.svg)](https://github.com/Skymly/Observables.Samples/actions/workflows/build.yml)
 
-**[Skymly/Observables](https://github.com/Skymly/Observables)** 的可运行示例应用集，基于 [nuget.org](https://www.nuget.org/packages/Observables.Events.R3/0.6.0) 上 **`0.6.0`** 版本的 NuGet 元包（覆盖 Events、RestAPI、SignalR、Mqtt、WebSocket、Grpc、Sse、Nats、Postgres 与 Redis）。
+**[Skymly/Observables](https://github.com/Skymly/Observables)** 的可运行示例应用集，基于 [nuget.org](https://www.nuget.org/packages/Observables.Events.R3/1.0.0) 上 **`1.0.0`** 版本的 NuGet 元包（覆盖 Events、RestAPI、SignalR、Mqtt、WebSocket、Grpc、Sse、Nats、Postgres 与 Redis）。
 
 | 包名 | 示例项目 |
 |------|----------|
@@ -65,7 +65,7 @@ dotnet run --project Observables.Samples.Events.Routed
 
 CI 使用 Nuke：`./build.cmd Ci`（构建并运行控制台示例；在 GitHub Actions 上**跳过** `Observables.Samples.Events.Routed`）。
 
-`Directory.Build.props` 默认将 `ObservablesPackageVersion` 设为 **`0.6.0`**，且 `UseLocalObservables=false`。
+`Directory.Build.props` 默认将 `ObservablesPackageVersion` 设为 **`1.0.0`**，且 `UseLocalObservables=false`。
 
 ## 本地联调 Observables 主仓（可选）
 

@@ -1,12 +1,12 @@
 # Observables.Samples.Mqtt
 
-Console sample for **`Observables.Mqtt.R3`** `0.6.0` (declarative topic interface �?R3 `Observable` + `MqttService.For`).
+Console sample for **`Observables.Mqtt.R3`** `1.0.0` (declarative topic interface �?R3 `Observable` + `MqttService.For`).
 
 ## Package reference (default)
 
 ```xml
-<PackageReference Include="Observables.Mqtt.R3" Version="0.6.0" />
-<PackageReference Include="Observables.Mqtt.MQTTnet4" Version="0.6.0" />
+<PackageReference Include="Observables.Mqtt.R3" Version="1.0.0" />
+<PackageReference Include="Observables.Mqtt.MQTTnet4" Version="1.0.0" />
 <PackageReference Include="MQTTnet" Version="4.3.7.1207" />
 ```
 

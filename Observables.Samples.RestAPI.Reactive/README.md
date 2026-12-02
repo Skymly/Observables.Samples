@@ -1,6 +1,6 @@
 # Observables.Samples.RestAPI.Reactive
 
-Console sample for **`Observables.RestAPI.Reactive`** `0.6.0` �?declarative HTTP interface proxies returning `IObservable<T>`.
+Console sample for **`Observables.RestAPI.Reactive`** `1.0.0` �?declarative HTTP interface proxies returning `IObservable<T>`.
 
 ## Run
 

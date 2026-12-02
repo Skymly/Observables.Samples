@@ -1,6 +1,6 @@
 # Observables.Samples.Events.Reactive
 
-Console sample for **`Observables.Events.Reactive`** `0.6.0` �?classic CLR events to `IObservable<T>`.
+Console sample for **`Observables.Events.Reactive`** `1.0.0` �?classic CLR events to `IObservable<T>`.
 
 ## Run
 

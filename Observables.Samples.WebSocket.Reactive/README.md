@@ -1,6 +1,6 @@
 # Observables.Samples.WebSocket.Reactive
 
-Console sample for **`Observables.WebSocket.Reactive`** `0.6.0` �?declarative `[WebSocket]` interface proxies returning `IObservable<T>`.
+Console sample for **`Observables.WebSocket.Reactive`** `1.0.0` �?declarative `[WebSocket]` interface proxies returning `IObservable<T>`.
 
 ## Run
 
