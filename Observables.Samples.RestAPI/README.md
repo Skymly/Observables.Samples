@@ -6,7 +6,7 @@ Console sample for **`Observables.RestAPI.R3`** `0.5.1` (declarative HTTP �?`T
 
 ```xml
 <PackageReference Include="Observables.RestAPI.R3" Version="0.5.1" />
-<PackageReference Include="R3" Version="1.3.0" />
+<PackageReference Include="R3" Version="1.3.1" />
 ```
 
 Runtime and R3 source generator are bundled in the meta-package.
